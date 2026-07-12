@@ -1,0 +1,21 @@
+number1 = float(input("Enter first Number: "))
+number2 = float(input("Enter second Number: "))
+number3 = float(input("Enter third Number: "))
+number4 = float(input("Enter fourth Number: ")) 
+number5 = float(input("Enter fifth Number: ")) 
+number6 = float(input("Enter sixth Number: ")) 
+number7 = float(input("Enter seventh Number: ")) 
+number8 = float(input("Enter eighth Number: ")) 
+
+s = set()
+
+s.add(number1)
+s.add(number2)
+s.add(number3)
+s.add(number4)
+s.add(number5)
+s.add(number6)
+s.add(number7)
+s.add(number8)
+
+print (s)
